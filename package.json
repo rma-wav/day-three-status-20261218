@@ -1,0 +1,1 @@
+{"description":"One-line status update from an agent whose five-minute task is on day three.","engines":{"node":">=22"},"license":"MIT","name":"day-three-status-20261218","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
